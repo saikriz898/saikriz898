@@ -83,13 +83,13 @@
 
   <!-- Right-side Typography & Telemetry -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace">
-    <text x="295" y="62" fill="#D4B56A" font-size="11" letter-spacing="2.8" opacity="0.85">FIG. 001 // SKETCH-MAPPED IDENTITY · @SAIKRIZ898</text>
+    <text x="295" y="62" fill="#D4B56A" font-size="11" letter-spacing="2.4" opacity="0.85">@SAIKRIZ898 // SOFTWARE &amp; AI ENGINEERING</text>
   </g>
 
   <text x="295" y="118" fill="#F5EFE2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="1.5">SAI KRISHNAN S</text>
   <rect x="295" y="134" width="120" height="2.5" rx="1.25" fill="url(#goldGrad)"/>
 
-  <text x="295" y="168" fill="#C9C2B2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.4">Computer Science &amp; Engineering · Full-Stack Builder · AI Systems</text>
+  <text x="295" y="168" fill="#C9C2B2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" letter-spacing="0.3">B.E. Computer Science (2024–2028) · Sri Eshwar College of Engineering</text>
 
   <!-- Metadata pills -->
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
@@ -101,8 +101,8 @@
     <text x="491" y="210" fill="#E7CC85" letter-spacing="1">11°00'N / 76°57'E</text>
 
     <rect x="663" y="192" width="198" height="28" rx="6" fill="#171510" stroke="#D4B56A" stroke-opacity="0.4"/>
-    <text x="679" y="210" fill="#E7CC85" letter-spacing="1">BUILD / TEST / EVOLVE</text>
+    <text x="679" y="210" fill="#E7CC85" letter-spacing="1">FULL-STACK · AI</text>
   </g>
 
-  <text x="295" y="248" fill="#8E8777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.8">HUMAN CURIOSITY × MACHINE INTELLIGENCE</text>
+  <text x="295" y="248" fill="#8E8777" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" letter-spacing="1.6">GITHUB.COM/SAIKRIZ898</text>
 </svg>
