@@ -4,9 +4,9 @@
 
 <br/>
 
-<a href="https://github.com/saikriz898"><img src="https://img.shields.io/badge/GITHUB-@saikriz898-0D0D0D?style=for-the-badge&logo=github&logoColor=D4B56A&labelColor=171510" alt="GitHub" /></a>
-<a href="https://github.com/saikriz898?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-ALL-0D0D0D?style=for-the-badge&logo=git&logoColor=D4B56A&labelColor=171510" alt="Repositories" /></a>
-<a href="https://github.com/saikriz898/saikriz898/actions/workflows/snake.yml"><img src="https://img.shields.io/github/actions/workflow/status/saikriz898/saikriz898/snake.yml?branch=main&style=for-the-badge&label=CONTRIBUTION%20SYNC&color=D4B56A&labelColor=171510" alt="Contribution Sync" /></a>
+<a href="https://github.com/saikriz898"><img src="https://img.shields.io/badge/GITHUB-@saikriz898-0D1117?style=for-the-badge&logo=github&logoColor=39D353&labelColor=161B22" alt="GitHub" /></a>
+<a href="https://github.com/saikriz898?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-ALL-0D1117?style=for-the-badge&logo=git&logoColor=39D353&labelColor=161B22" alt="Repositories" /></a>
+<a href="https://github.com/saikriz898/saikriz898/actions/workflows/update-profile.yml"><img src="https://img.shields.io/github/actions/workflow/status/saikriz898/saikriz898/update-profile.yml?branch=main&style=for-the-badge&label=GRAPH%20SYNC&color=39D353&labelColor=161B22" alt="Graph Sync" /></a>
 
 </div>
 
@@ -25,12 +25,8 @@ I'm **Sai Krishnan S**, a Computer Science and Engineering undergraduate at **Sr
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/saikriz898/saikriz898/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake" />
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=saikriz898&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E7CC85&text_color=F4EFE5&icon_color=D4B56A&rank_icon=github" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saikriz898&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E7CC85&text_color=F4EFE5" height="165" alt="Most used languages" />
+<!-- Self-built via scripts/build_contrib_svg.py & .github/workflows/update-profile.yml -->
+<img src="https://raw.githubusercontent.com/saikriz898/saikriz898/output/github-contributions.svg" width="100%" alt="Live GitHub Contributions and Stats" />
 
 </div>
 
